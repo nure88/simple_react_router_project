@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/* Share font family */
+
+.font-family-inter{
+   font-family: "Inter", sans-serif;
+}
+.text-gradient {
+  background: linear-gradient(125deg, rgba(99, 46, 227, 1), rgba(159, 98, 242, 1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+}
+.milion-count-section{
+  background: linear-gradient(rgba(159, 98, 242, 1),rgba(159, 98, 242, 1));
+}
+
+.left-hero.io-style{
+.left-hero.io-style {
+  background: linear-gradient(125.07deg, rgba(99, 46, 227, 1), rgba(159, 98, 242, 1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  
+  font-family: Inter, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.63rem;
+  letter-spacing: 0;
+  text-align: left;
+  text-transform: capitalize;
+}
+
+}
