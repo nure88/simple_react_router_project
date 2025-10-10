@@ -50,8 +50,8 @@ const [installed, setInstalled] = useState([]);
 <div className="">
 
 <div className="border-b-1">
-  <h2>Title: {product.title}</h2>
-  <p className="mb-6">companyName: <span className="text-green-600">{product.companyName}</span></p>
+  <h2 className="text-2xl font-bold">Title: {product.title}</h2>
+  <p className="mb-6 text-[1]">companyName: <span className="text-green-600">{product.companyName}</span></p>
 </div>
 
 <div className="flex">
@@ -60,7 +60,7 @@ const [installed, setInstalled] = useState([]);
   <div className="">
 
   <p>Downloads</p>
-  <h2>{product.downloads}K</h2>
+  <h2 className="text-2xl font-bold">{product.downloads}K</h2>
   </div>
 
   <div>
@@ -69,7 +69,7 @@ const [installed, setInstalled] = useState([]);
     <div>
 
   <p>Avarage Rationgs</p>
-  <h2 color="">{product.ratingAvg}M</h2>
+  <h2 className="text-2xl font-bold">{product.ratingAvg}M</h2>
   </div>
 
   <div>
@@ -79,7 +79,7 @@ const [installed, setInstalled] = useState([]);
     <div>
 
   <p>Total Reviews</p>
-  <h2>{product.reviews}</h2>
+  <h2 className="text-2xl font-bold">{product.reviews}</h2>
   </div>
 
   <div>
@@ -89,9 +89,18 @@ const [installed, setInstalled] = useState([]);
 
 
 </div>
-<div className="flex items-center justify-center my-6">
-  <button onClick={() => handleInstall(product.id)} disabled={installed}  className="bg-blue-400 py-2 px-3 text-white"> {installed ? "Installed ✅" : "Install Now (200pm)"}</button>
-</div>
+<button
+  onClick={() => handleInstall(product.id)}
+  disabled={installed.includes(product.id)} 
+  className={`py-2  px-3 text-white rounded ${
+    installed.includes(product.id)
+      ? "bg-green-500 cursor-not-allowed"
+      : "bg-blue-400 hover:bg-blue-500"
+  }`}
+>
+  {installed.includes(product.id) ? "Installed ✅" : "Install Now (200pm)"}
+</button>
+<p className="pb-4"></p>
 </div>
 
     </div>
