@@ -44,7 +44,7 @@ const [installed, setInstalled] = useState([]);
     <div className="flex gap-x-10 items-center justify-center mx-auto mb-7 shadow-lg">
 
 <div>
-  <img className="rounded" src={product.image} alt="" />
+  <img className="rounded w-70" src={product.image} alt="" />
 </div>
 
 
@@ -107,7 +107,7 @@ const [installed, setInstalled] = useState([]);
     </div>
   ))
 }
-{/* jbj */}
+{/* Rechart */}
 <Rechart onProduct={products}/>
    </div>
   );

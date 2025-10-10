@@ -1,4 +1,12 @@
-import { BarChart, Bar, XAxis, YAxis, Tooltip, CartesianGrid, ResponsiveContainer } from 'recharts';
+import {
+  BarChart,
+  Bar,
+  XAxis,
+  YAxis,
+  Tooltip,
+  CartesianGrid,
+  ResponsiveContainer,
+} from "recharts";
 
 export const Rechart = ({ onProduct }) => {
   if (!onProduct || onProduct.length === 0) {
@@ -7,13 +15,15 @@ export const Rechart = ({ onProduct }) => {
 
   return (
     <>
-      {onProduct.map(product => {
+      {onProduct.map((product) => {
         const data = Array.isArray(product.ratings)
-          ? product.ratings.map(r => ({ name: r.name, count: r.count }))
+          ? product.ratings.map((r) => ({ name: r.name, count: r.count }))
           : [];
 
         if (data.length === 0) {
-          return <p key={product.id}>No rating data for {product.title}</p>;
+          return (
+            <p key={product.id}>No rating data for {product.title}</p>
+          );
         }
 
         return (
@@ -36,9 +46,6 @@ export const Rechart = ({ onProduct }) => {
           </div>
         );
       })}
-    <div>
-p
-    </div>
     </>
   );
 };
