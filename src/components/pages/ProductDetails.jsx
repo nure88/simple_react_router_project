@@ -3,6 +3,7 @@ import useProducts from "../../Hooks/useProducts";
 import { getStoredProduct } from "../../utilis/productStore";
 import { Download, MessageCircleHeart, Star } from "lucide-react";
 import { toast, ToastContainer } from "react-toastify";
+import { Rechart } from "../rechart/Rechart";
 
 const ProductDetails = () => {
   const { products } = useProducts();
@@ -75,7 +76,7 @@ const [installed, setInstalled] = useState([]);
   <div>
     <Star color="blue" />
   </div>
-  
+       
     <div>
 
   <p>Total Reviews</p>
@@ -106,7 +107,8 @@ const [installed, setInstalled] = useState([]);
     </div>
   ))
 }
-
+{/* jbj */}
+<Rechart onProduct={products}/>
    </div>
   );
 };
